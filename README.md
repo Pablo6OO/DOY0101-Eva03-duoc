@@ -17,7 +17,7 @@ Se instaló Istio, se habilitó la inyección automática de *sidecars* en el *n
 ## 3. Observabilidad de la malla con Kiali y Prometheus (`IE3`)
 Se desplegaron Prometheus y Kiali, se expuso Kiali mediante un servicio tipo `LoadBalancer` y se generó tráfico hacia `productpage` verificando respuestas `HTTP 200`.
 
-- Evidencias: `evidencias/05-trafico-bookinfo-http-200.png`.
+- Evidencias: `evidencias/05-trafico-bookinfo-http-200.png` (se registró el tráfico `HTTP 200` hacia `productpage` y el estado de la vista disponible en el panel).
 
 ## 4. Observabilidad de infraestructura con AWS CloudWatch (`IE4`)
 Se habilitó la observabilidad en AWS CloudWatch (Container Insights y logs de contenedores), revisando métricas de uso de CPU y memoria del clúster y diferenciando su rol frente a Kiali y Prometheus.
@@ -35,7 +35,7 @@ Cuando el sistema presenta fallos, uno debería mirar ambos lados, tanto el como
 ## 6. Limpieza de recursos y control de costos (`IE6`)
 Al finalizar las pruebas se procedió a limpiar los recursos del entorno en el AWS Academy Learner Lab (balanceadores/servicios, aplicación y clúster EKS) para evitar consumo innecesario del crédito disponible.
 
-- Se eliminaron los recursos como cualquier conexión, clúster y demás que haya quedado deambulando por ahí, la idea era que al terminar bajar todo lo que se haya hecho para cuidar el presupuesto y dejar el entorno limpio para futuro.
+- Se eliminaron los recursos desplegados, servicios/balanceadores, clúster y demás elementos asociados para cuidar el presupuesto del laboratorio y dejar el entorno limpio.
 
 ## 7. Conclusiones y reflexiones individuales
 - **Conclusión:** Se pudo levantar un Clúster EKS con Istio, Bookinfo, Kiali o también Prometheus y CloudWatch, todo se pudo lograr dentro de las restricciones del entorno de Laboratorio de AWS Academy. En este entorno de laboratorio, se pudo entender como el tráfico si influye en los recursos del clúster. Algunas complicaciones fueron los de tener errores en algunos códigos, problemas con las conexiones y problemas al encontrar ciertas partes específicas que visitar, como CloudWatch. Tras terminar con el laboratorio sin inconvenientes, se pudo borrar todos los recursos para cuidar los créditos del laboratorio y sin ningún inconveniente extra.
