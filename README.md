@@ -1,8 +1,7 @@
 # Evaluación Parcial N°3 — Observabilidad de microservicios con Istio, Kiali y CloudWatch
 
 **Asignatura:** Ingeniería DevOps (`DOY0101`)  
-**Integrante:** Pablo Díaz
-
+**Integrante:** Pablo Díaz  
 **Repositorio / Carpeta:** `EVA03`
 
 ## 1. Contexto y configuración del clúster (`IE1`)
