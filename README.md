@@ -17,7 +17,7 @@ Se instaló Istio, se habilitó la inyección automática de *sidecars* en el *n
 ## 3. Observabilidad de la malla con Kiali y Prometheus (`IE3`)
 Se desplegaron Prometheus y Kiali, se expuso Kiali mediante un servicio tipo `LoadBalancer` y se generó tráfico hacia `productpage` verificando respuestas `HTTP 200`.
 
-- Evidencias: `evidencias/05-trafico-bookinfo-http-200.png` (y detalle de lo observado / faltante en el grafo de Kiali).
+- Evidencias: `evidencias/05-trafico-bookinfo-http-200.png`.
 
 ## 4. Observabilidad de infraestructura con AWS CloudWatch (`IE4`)
 Se habilitó la observabilidad en AWS CloudWatch (Container Insights y logs de contenedores), revisando métricas de uso de CPU y memoria del clúster y diferenciando su rol frente a Kiali y Prometheus.
