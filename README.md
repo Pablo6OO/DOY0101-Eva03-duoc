@@ -2,6 +2,7 @@
 
 **Asignatura:** Ingeniería DevOps (`DOY0101`)  
 **Integrante:** Pablo Díaz
+
 **Repositorio / Carpeta:** `EVA03`
 
 ## 1. Contexto y configuración del clúster (`IE1`)
